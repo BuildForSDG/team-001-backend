@@ -43,7 +43,7 @@
     "express-fileupload": "^1.5.2",
     "joi": "^18.3.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.12.2",
     "multer": "^2.5.0",
     "pino": "^10.4.0"
   },
